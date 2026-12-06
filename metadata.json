@@ -1,0 +1,6 @@
+{
+  "name": "Indonesian Literary Bookshelf",
+  "description": "A personal archival bookshelf showcasing 32 Indonesian literary works by Ziggy Zezsyazeoviennazabrizkie, Pramoedya Ananta Toer, Ayu Utami, and Iksaka Banu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
